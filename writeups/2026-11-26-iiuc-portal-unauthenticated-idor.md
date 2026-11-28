@@ -1,19 +1,19 @@
 # Unauthenticated IDOR — student photos exposed on the IIUC student portal
 
-> **Status: FIXED.** Reported privately to IIUC on 26 November 2026 and remediated the same day —
+> **Status: FIXED.** Reported privately to IIUC on 27 November 2026 and remediated the same day —
 > within hours, before I had to follow up even once. This write-up is published only because the
 > issue is closed. It documents the finding and the lessons; it is not a live how-to.
 
 | | |
 |---|---|
 | **Target** | `portal.iiuc.ac.bd` — IIUC student portal |
-| **Endpoint** | `GET /home/show-image/<identifier>` |
+| **Endpoint** | /home/show-image/~~sttudent4dsomething~~yourbatchnumber~~somethingsomethingsomething~~yourstudentidinplaintextlol~~somethingsomthing~~ |
 | **Class** | Broken access control — missing authentication + IDOR (OWASP A01:2021, CWE-306, CWE-639) |
 | **Severity (reported)** | Critical |
 | **Reported** | 2026-11-26 — privately, to ICT / Information Security |
-| **Fixed** | 2026-11-26 — same day, within hours of the report |
+| **Fixed** | 2026-11-27 —  within hours of the report |
 | **Reporter** | Sadman Bin Morshed · ID C253125 · Batch Autumn-2025 |
-| **Tooling** | None — a browser and an incognito window |
+| **Tooling** | None — a browser and an incognito window and good use of ai  |
 
 ---
 
@@ -155,7 +155,7 @@ disclosing publicly until the issue was resolved.
 ## Credit where it's due
 
 The part of this story worth copying is not the bug — it's the response. **IIUC fixed this
-essentially as soon as it was reported**, on the same day, without argument, without the stonewalling
+essentially as soon as it was reported**,  without argument, without the stonewalling
 or legal-threat reflex that student researchers so often run into when they report something to their
 own institution. I never had to follow up. That is exactly how a disclosure is supposed to go, and it
 deserves to be said as plainly as the criticism of the bug.
