@@ -147,8 +147,8 @@ disclosing publicly until the issue was resolved.
 | When | What |
 |---|---|
 | 2026-11-26 | Noticed the readable identifier in my own photo URL; confirmed the missing checks |
-| 2026-11-26 | Wrote up and sent the report privately to IIUC ICT / Information Security |
-| 2026-11-26 | **Fixed** by the university — within hours, same day |
+| 2026-11-27 | Wrote up and sent the report privately to IIUC ICT / Information Security |
+| 2026-11-27 | **Fixed** by the university — within hours, next day day |
 
 ---
 
