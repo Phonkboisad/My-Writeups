@@ -11,7 +11,7 @@ teams that handle disclosure well.
 
 | Date | Target | Issue | Severity | Status |
 |---|---|---|---|---|
-| 2026-11-26 | IIUC student portal | [Unauthenticated IDOR — student photos](writeups/2026-11-26-iiuc-portal-unauthenticated-idor.md) | Critical (reported) | ✅ Fixed same day |
+| 2026-11-26 | IIUC student portal | [Unauthenticated IDOR — student photos](writeups/2026-11-26-iiuc-portal-unauthenticated-idor.md) | Critical (reported) | ✅ Fixed  |
 
 ## How I report
 
